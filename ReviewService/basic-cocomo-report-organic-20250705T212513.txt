@@ -1,0 +1,20 @@
+Basic COCOMO, using software project class: Organic
+Total lines of code  = 382 (0,382 kLOC)
+Effort Applied   (E) =   0,874 [person-months] (2,4 * kLOC ^ 1,05)
+Development Time (D) =   2,375 [months] (2,5 * E ^ 0,38)
+People Required  (P) =   0,368 [number of] (E / D)
+
+/src/main/java/it/unisalento/pas2425/reviewservice/dto/ReviewDto.java: 46 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/dto/ReviewListDTO.java: 12 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/domain/Review.java: 53 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/security/JwtUtilities.java: 68 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/security/SecurityConstants.java: 5 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/security/JwtAuthenticationFilter.java: 49 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/repositories/ReviewRepository.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/configuration/SecurityConfig.java: 48 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/restcontrollers/ReviewRestController.java: 74 LOC
+/src/main/java/it/unisalento/pas2425/reviewservice/ReviewServiceApplication.java: 9 LOC
+/src/test/java/it/unisalento/pas2425/reviewservice/ReviewServiceApplicationTests.java: 9 LOC
+
+Excluded files in:
+	/.idea/

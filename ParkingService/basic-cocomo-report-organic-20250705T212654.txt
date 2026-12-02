@@ -1,0 +1,39 @@
+Basic COCOMO, using software project class: Organic
+Total lines of code  = 1817 (1,817 kLOC)
+Effort Applied   (E) =   4,493 [person-months] (2,4 * kLOC ^ 1,05)
+Development Time (D) =   4,425 [months] (2,5 * E ^ 0,38)
+People Required  (P) =   1,015 [number of] (E / D)
+
+/src/main/java/it/unisalento/pas2425/parkingservice/dto/ParkingDTO.java: 93 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/dto/ParkingListDTO.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/dto/ParkingQueryDTO.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/domain/Parking.java: 97 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/domain/ParkingStatus.java: 4 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/domain/ReservationAttempt.java: 25 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/service/ParkingService.java: 133 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/security/JwtUtilities.java: 72 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/security/SecurityConstants.java: 5 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/security/JwtAuthenticationFilter.java: 53 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/events/Event.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/events/BlockParkingEvent.java: 67 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/events/ExchangeParkingEvent.java: 31 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/events/ParkingDeleteNotification.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/commands/Command.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/commands/BlockParkingCommand.java: 33 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/commands/SagaCompletedCommand.java: 26 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/commands/ExchangeParkingCommand.java: 33 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/rollback/RollBackCommand.java: 10 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/rollback/ResetCommandParking.java: 44 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/contracts/rollback/RollBackBlockParkingCommand.java: 31 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/components/MessageListener.java: 45 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/exceptions/ParkingExistsException.java: 7 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/repositories/ParkingRepository.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/configuration/SecurityConfig.java: 47 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/configuration/RabbitSagaTopicConfig.java: 65 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/restcontrollers/ParkingRestController.java: 266 LOC
+/src/main/java/it/unisalento/pas2425/parkingservice/ParkingServiceApplication.java: 9 LOC
+/src/test/java/it/unisalento/pas2425/parkingservice/ParkingServiceApplicationTests.java: 9 LOC
+/build/reports/problems/problems-report.html: 550 LOC
+
+Excluded files in:
+	/.idea/

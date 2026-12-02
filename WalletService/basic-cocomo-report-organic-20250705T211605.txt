@@ -1,0 +1,50 @@
+Basic COCOMO, using software project class: Organic
+Total lines of code  = 2452 (2,452 kLOC)
+Effort Applied   (E) =   6,155 [person-months] (2,4 * kLOC ^ 1,05)
+Development Time (D) =   4,987 [months] (2,5 * E ^ 0,38)
+People Required  (P) =   1,234 [number of] (E / D)
+
+/src/main/java/it/unisalento/pas2425/walletservice/dto/WalletDTO.java: 35 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/domain/Wallet.java: 52 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/domain/paymentdomain/PaymentPurpose.java: 4 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/domain/TokenBlock.java: 26 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/domain/AdminWallet.java: 22 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/domain/Transaction.java: 63 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/service/WalletSagaService.java: 276 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/service/WalletPaymentService.java: 70 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/service/WalletUserInteractionService.java: 78 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/security/JwtUtilities.java: 68 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/security/SecurityConstants.java: 5 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/security/JwtAuthenticationFilter.java: 49 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/events/Event.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/events/ExchangeTokenEvent.java: 39 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/events/TokenAllocationEvent.java: 39 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/commands/Command.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/commands/AllocateTokenCommand.java: 33 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/commands/ExchangeTokenCommand.java: 47 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/rollback/RollBackCommand.java: 10 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/rollback/ResetCommandWallet.java: 28 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/rollback/TokenExchangeRollBackCommand.java: 26 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/rollback/TokenAllocationRollBackCommand.java: 31 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/sagacontracts/WalletCommandType.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/paymentcontracts/PaymentEventDTO.java: 46 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/contracts/paymentcontracts/PaymentMessageDTO.java: 39 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/components/SagaMessageListener.java: 66 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/components/PaymentMessageListener.java: 26 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/components/UserInteractionListener.java: 36 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/repositories/WalletRepository.java: 10 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/repositories/AdminWalletRepository.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/repositories/TransactionRepository.java: 10 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/configuration/SecurityConfig.java: 47 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/configuration/RabbitPaymentConfig.java: 46 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/configuration/AbstractRabbitConfig.java: 29 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/configuration/RabbitSagaTopicConfig.java: 70 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/configuration/RabbitUserInteractionConfig.java: 65 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/restcontrollers/WalletRestController.java: 160 LOC
+/src/main/java/it/unisalento/pas2425/walletservice/WalletServiceApplication.java: 9 LOC
+/src/test/java/it/unisalento/pas2425/walletservice/WalletRestControllerTest.java: 197 LOC
+/src/test/java/it/unisalento/pas2425/walletservice/WalletServiceApplicationTests.java: 9 LOC
+/build/reports/problems/problems-report.html: 550 LOC
+
+Excluded files in:
+	/.idea/

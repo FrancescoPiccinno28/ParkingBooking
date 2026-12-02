@@ -1,0 +1,32 @@
+services:
+
+  my-sba:
+    image: openjdk:21
+    platform: linux/amd64
+    container_name: bookingservice_sba_image
+    ports:
+      - 8095:8080
+      - 8096:8000
+    expose:
+      - "8096"
+    depends_on:
+      - bookingservice-db
+    networks:
+      - shared-net
+    volumes:
+      - ./build/libs:/app
+    working_dir: /app
+    entrypoint: ["java", "-Xdebug", "-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:8000", "-jar", "/app/BookingService-0.0.1-SNAPSHOT.jar"]
+
+  bookingservice-db:
+    image: mongo:4.4
+    platform: linux/amd64
+    container_name: bookingservice_mongodbimage
+    ports:
+      - 27038:27017
+    networks:
+      - shared-net
+
+networks:
+  shared-net:
+    driver: bridge

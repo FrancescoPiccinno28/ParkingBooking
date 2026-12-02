@@ -1,0 +1,62 @@
+Basic COCOMO, using software project class: Organic
+Total lines of code  = 3795 (3,795 kLOC)
+Effort Applied   (E) =   9,736 [person-months] (2,4 * kLOC ^ 1,05)
+Development Time (D) =   5,936 [months] (2,5 * E ^ 0,38)
+People Required  (P) =   1,640 [number of] (E / D)
+
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/sagaDto/SagaListDTO.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/sagaDto/SagaStartDTO.java: 24 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/sagaDto/SagaStateDTO.java: 58 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/sagaDto/ValidationDTO.java: 10 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/reportDto/GridReport.java: 15 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/reportDto/HourlyBookingReport.java: 29 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/ReservationDTO.java: 75 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/dto/ReservationListDTO.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/domain/SagaState.java: 103 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/domain/SagaStatus.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/domain/Reservation.java: 75 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/service/BookingService.java: 256 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/security/JwtUtilities.java: 72 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/security/SecurityConstants.java: 5 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/security/JwtAuthenticationFilter.java: 52 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/events/wallet/ExchangeTokenEvent.java: 39 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/events/wallet/TokenAllocationEvent.java: 40 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/events/parking/BlockParkingEvent.java: 68 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/events/parking/ExchangeParkingEvent.java: 32 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/events/parking/ParkingDeleteNotification.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/events/Event.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/wallet/AllocateTokenCommand.java: 34 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/wallet/ExchangeTokenCommand.java: 48 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/parking/BlockParkingCommand.java: 34 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/parking/SagaCompletedCommand.java: 27 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/parking/ExchangeParkingCommand.java: 34 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/rollback/ResetCommandWallet.java: 29 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/rollback/ResetCommandParking.java: 44 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/rollback/RollBackBlockParkingCommand.java: 32 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/rollback/TokenExchangeRollBackCommand.java: 27 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/rollback/TokenAllocationRollBackCommand.java: 32 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/Command.java: 9 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/contracts/commands/RollBackCommand.java: 10 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/components/MessageListener.java: 61 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/repositories/SagaStateRepository.java: 22 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/repositories/ReservationRepository.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/configuration/SecurityConfig.java: 48 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/configuration/RabbitSagaTopicConfig.java: 131 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/restcontrollers/BookingRestControllers.java: 222 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/restcontrollers/AdminReportRestController.java: 81 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/restcontrollers/ReservationRestController.java: 77 LOC
+/src/main/java/it/unisalento/pas2425/bookingservice/BookingServiceApplication.java: 9 LOC
+/src/test/java/it/unisalento/pas2425/bookingservice/service/BookingServiceTest.java: 137 LOC
+/src/test/java/it/unisalento/pas2425/bookingservice/restcontrollers/BookingRestControllersTest.java: 455 LOC
+/src/test/java/it/unisalento/pas2425/bookingservice/restcontrollers/AdminReportRestControllerTest.java: 170 LOC
+/src/test/java/it/unisalento/pas2425/bookingservice/restcontrollers/ReservationRestControllersTest.java: 230 LOC
+/src/test/java/it/unisalento/pas2425/bookingservice/BookingServiceApplicationTests.java: 9 LOC
+/build/reports/problems/problems-report.html: 550 LOC
+/build/test-results/test/TEST-it.unisalento.pas2425.bookingservice.service.BookingServiceTest.xml: 21 LOC
+/build/test-results/test/TEST-it.unisalento.pas2425.bookingservice.BookingServiceApplicationTests.xml: 88 LOC
+/build/test-results/test/TEST-it.unisalento.pas2425.bookingservice.restcontrollers.BookingRestControllersTest.xml: 44 LOC
+/build/test-results/test/TEST-it.unisalento.pas2425.bookingservice.restcontrollers.AdminReportRestControllerTest.xml: 31 LOC
+/build/test-results/test/TEST-it.unisalento.pas2425.bookingservice.restcontrollers.ReservationRestControllersTest.xml: 32 LOC
+
+Excluded files in:
+	/.idea/

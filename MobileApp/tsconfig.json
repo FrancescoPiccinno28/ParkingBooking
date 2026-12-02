@@ -1,0 +1,19 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",          // importante per i path relativi alla root
+    "paths": {
+      "@/*": ["./*"],       // alias @ punta alla root del progetto
+      "@config/*": ["./src/config/*"],  // esempio alias per config
+      "@utils/*": ["./src/utils/*"],    // esempio alias per utils
+      "@components/*": ["./src/components/*"] // esempio alias per componenti
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ]
+}

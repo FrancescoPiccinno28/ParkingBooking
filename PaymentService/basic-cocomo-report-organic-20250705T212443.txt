@@ -1,0 +1,36 @@
+Basic COCOMO, using software project class: Organic
+Total lines of code  = 1712 (1,712 kLOC)
+Effort Applied   (E) =   4,221 [person-months] (2,4 * kLOC ^ 1,05)
+Development Time (D) =   4,321 [months] (2,5 * E ^ 0,38)
+People Required  (P) =   0,977 [number of] (E / D)
+
+/src/main/java/it/unisalento/pas2425/paymentservice/dto/CardDTO.java: 60 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/dto/CardListDTO.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/dto/TransactionDTO.java: 78 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/dto/TransactionListDTO.java: 11 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/domain/Card.java: 70 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/domain/Transaction.java: 60 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/domain/PaymentPurpose.java: 4 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/domain/TransactionStatus.java: 4 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/domain/PaymentConfiguration.java: 15 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/service/PaymentService.java: 53 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/security/JwtUtilities.java: 72 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/security/SecurityConstants.java: 5 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/security/JwtAuthenticationFilter.java: 53 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/contracts/PaymentEventDTO.java: 46 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/contracts/PaymentMessageDTO.java: 39 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/components/PaymentMessageListener.java: 21 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/repositories/CardRepository.java: 14 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/repositories/TransactionRepository.java: 13 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/repositories/PaymentConfigurationRepository.java: 8 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/configuration/RabbitConfig.java: 42 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/configuration/SecurityConfig.java: 48 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/restcontrollers/CardRestController.java: 173 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/restcontrollers/TransactionRestController.java: 200 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/restcontrollers/ConfigurationRestController.java: 44 LOC
+/src/main/java/it/unisalento/pas2425/paymentservice/PaymentServiceApplication.java: 9 LOC
+/src/test/java/it/unisalento/pas2425/paymentservice/PaymentServiceApplicationTests.java: 9 LOC
+/build/reports/problems/problems-report.html: 550 LOC
+
+Excluded files in:
+	/.idea/

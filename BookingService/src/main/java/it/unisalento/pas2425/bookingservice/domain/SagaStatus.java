@@ -1,0 +1,13 @@
+package it.unisalento.pas2425.bookingservice.domain;
+
+public enum SagaStatus {
+    STARTED,
+    FAILED,
+    PENDING_PARKING_BLOCK,
+    WAITING_FOR_BUYER_ARRIVAL,
+    WAITING_FOR_SELLER_VALIDATION,
+    PARKING_EXCHANGE_PENDING,
+    TOKEN_EXCHANGE_PENDING,
+    COMPLETED
+
+}

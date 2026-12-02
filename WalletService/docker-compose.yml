@@ -1,0 +1,32 @@
+services:
+
+  my-sba:
+    image: openjdk:21
+    platform: linux/amd64
+    container_name: walletservice_sba_image
+    ports:
+      - 8091:8080
+      - 8092:8000
+    expose:
+      - "8000"
+    depends_on:
+      - walletservice-db
+    networks:
+      - shared-net
+    volumes:
+      - ./build/libs:/app
+    working_dir: /app
+    entrypoint: ["java", "-Xdebug", "-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:8000", "-jar", "/app/WalletService-0.0.1-SNAPSHOT.jar"]
+
+  walletservice-db:
+    image: mongo:4.4
+    platform: linux/amd64
+    container_name: walletservice_mongodbimage
+    ports:
+      - 27029:27017
+    networks:
+      - shared-net
+
+networks:
+  shared-net:
+    driver: bridge
